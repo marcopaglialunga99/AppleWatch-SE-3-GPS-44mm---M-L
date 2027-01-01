@@ -8,7 +8,7 @@
       "last": {
         "price": 309.0,
         "url": "https://www.apple.com/it/shop/buy-watch/apple-watch-se/44mm-gps-mezzanotte-alluminio-mezzanotte-cinturino-sport-m-l-se",
-        "checked_at": "2027-01-01T19:14:32+01:00",
+        "checked_at": "2027-01-02T00:50:29+01:00",
         "seller": null,
         "product_name": "Acquista Apple Watch SE 3 - Apple (IT)",
         "availability": "unknown",
@@ -3136,18 +3136,25 @@
           "seller": null,
           "availability": "unknown",
           "source": "playwright"
+        },
+        {
+          "price": 309.0,
+          "checked_at": "2027-01-02T00:50:29+01:00",
+          "seller": null,
+          "availability": "unknown",
+          "source": "playwright"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:14:32+01:00",
+      "last_success_at": "2027-01-02T00:50:29+01:00",
       "last_error_at": null
     },
     "euronics_mezzanotte_banda_mezzanotte_ml": {
       "last": {
         "price": 277.0,
         "url": "https://www.euronics.it/telefonia/wearable/smartwatch/apple---watch-se-3-gps-44mm-alluminio-sport-band-mezzanotte---m-l/252011591.html",
-        "checked_at": "2027-01-01T19:14:33+01:00",
+        "checked_at": "2027-01-02T00:50:29+01:00",
         "seller": null,
         "product_name": "APPLE - Watch SE 3 GPS 44mm Alluminio-Sport Band Mezzanotte - M/L | Euronics",
         "availability": "unavailable",
@@ -6296,18 +6303,25 @@
           "seller": null,
           "availability": "unavailable",
           "source": "requests"
+        },
+        {
+          "price": 277.0,
+          "checked_at": "2027-01-02T00:50:29+01:00",
+          "seller": null,
+          "availability": "unavailable",
+          "source": "requests"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:14:33+01:00",
+      "last_success_at": "2027-01-02T00:50:29+01:00",
       "last_error_at": null
     },
     "euronics_mezzanotte_blu_marino_ml": {
       "last": {
         "price": 309.0,
         "url": "https://www.euronics.it/telefonia/wearable/smartwatch/apple---watch-se-3-gps-44mm-alluminio-mezzanotte-sport-band-blu-marino---m-l/262010916.html",
-        "checked_at": "2027-01-01T19:14:34+01:00",
+        "checked_at": "2027-01-02T00:50:30+01:00",
         "seller": null,
         "product_name": "APPLE - Watch SE 3 GPS 44mm Alluminio Mezzanotte-Sport Band Blu marino - M/L | Euronics",
         "availability": "available",
@@ -9456,18 +9470,25 @@
           "seller": null,
           "availability": "available",
           "source": "requests"
+        },
+        {
+          "price": 309.0,
+          "checked_at": "2027-01-02T00:50:30+01:00",
+          "seller": null,
+          "availability": "available",
+          "source": "requests"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:14:34+01:00",
+      "last_success_at": "2027-01-02T00:50:30+01:00",
       "last_error_at": null
     },
     "unieuro_mezzanotte_mezzanotte_ml": {
       "last": {
         "price": 279.0,
         "url": "https://www.unieuro.it/online/Smartwatch/Watch-SE-3-GPS-44mm-Cassa-Alluminio-Mezzanotte-con-Sport-Band-Mezzanotte---M-L-pidAPLSE3GPS44MAMSBML",
-        "checked_at": "2027-01-01T19:14:36+01:00",
+        "checked_at": "2027-01-02T00:50:33+01:00",
         "seller": null,
         "product_name": "Apple Watch SE (3nd generation) SE 3 GPS 44mm Cassa Alluminio Mezzanotte con Sport Band Mezzanotte - M/L | Smartwatch in offerta su Unieuro",
         "availability": "unknown",
@@ -12602,18 +12623,25 @@
           "seller": null,
           "availability": "unknown",
           "source": "requests"
+        },
+        {
+          "price": 279.0,
+          "checked_at": "2027-01-02T00:50:33+01:00",
+          "seller": null,
+          "availability": "unknown",
+          "source": "requests"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:14:36+01:00",
+      "last_success_at": "2027-01-02T00:50:33+01:00",
       "last_error_at": null
     },
     "expert_mezzanotte_blu_marino_ml": {
       "last": {
         "price": 295.9,
         "url": "https://www.expert.it/it/it/exp/shop/product/watch-se-3-gps-cassa-44-mm-in-alluminio-mezzanotte-con-cinturino-sport-blu-mari/exp933162",
-        "checked_at": "2027-01-01T19:14:38+01:00",
+        "checked_at": "2027-01-02T00:50:34+01:00",
         "seller": null,
         "product_name": "APPLE Apple Watch WATCH SE 3 GPS, CASSA 44 MM IN ALLUMINIO MEZZANOTTE CON CINTURINO SPORT BLU MARINO - M/L  | Expert Italia",
         "availability": "unknown",
@@ -15461,18 +15489,25 @@
           "seller": null,
           "availability": "unknown",
           "source": "requests"
+        },
+        {
+          "price": 295.9,
+          "checked_at": "2027-01-02T00:50:34+01:00",
+          "seller": null,
+          "availability": "unknown",
+          "source": "requests"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:14:38+01:00",
+      "last_success_at": "2027-01-02T00:50:34+01:00",
       "last_error_at": null
     },
     "mediaworld_mezzanotte_blu_marino_ml": {
       "last": {
         "price": 299.0,
         "url": "https://www.mediaworld.it/it/product/_apple-apple-wtcse3gps44-alluminio-594759.html",
-        "checked_at": "2027-01-01T19:14:46+01:00",
+        "checked_at": "2027-01-02T00:50:41+01:00",
         "seller": null,
         "product_name": "APPLE Watch SE 3 GPS, Cassa 44 mm in alluminio mezzanotte con Cinturino Sport blu marino | M/L | MediaWorld.it",
         "availability": "available",
@@ -18600,11 +18635,18 @@
           "seller": null,
           "availability": "available",
           "source": "playwright"
+        },
+        {
+          "price": 299.0,
+          "checked_at": "2027-01-02T00:50:41+01:00",
+          "seller": null,
+          "availability": "available",
+          "source": "playwright"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:14:46+01:00",
+      "last_success_at": "2027-01-02T00:50:41+01:00",
       "last_error_at": null
     },
     "trony_mezzanotte_blu_marino_ml": {
@@ -21279,10 +21321,10 @@
           "source": "playwright"
         }
       ],
-      "consecutive_failures": 69,
+      "consecutive_failures": 70,
       "last_error": "prodotto non verificato: servono SE 3 + GPS + 44 mm + M/L + cassa Mezzanotte e cinturino non bianco",
       "last_success_at": "2026-12-19T00:55:36+01:00",
-      "last_error_at": "2027-01-01T19:14:54+01:00"
+      "last_error_at": "2027-01-02T00:50:49+01:00"
     },
     "comet_mezzanotte_blu_marino_ml": {
       "last": {
@@ -23165,16 +23207,16 @@
           "source": "requests"
         }
       ],
-      "consecutive_failures": 179,
+      "consecutive_failures": 180,
       "last_error": "requests: 403 Client Error: Forbidden for url: https://www.comet.it/apple-watch-se-3-gps-44mm-m-l-cassa-alluminio-mezzanotte-e-sport-band-blu-marino-APL049605-prdtt; browser: pagina browser troppo corta",
       "last_success_at": "2026-11-17T16:15:32+01:00",
-      "last_error_at": "2027-01-01T19:15:00+01:00"
+      "last_error_at": "2027-01-02T00:50:55+01:00"
     },
     "rstore_mezzanotte_mezzanotte_ml": {
       "last": {
         "price": 309.0,
         "url": "https://www.rstore.it/products/2026-apple-watch-se-cinturino-sport-3-generazione-mjl94ql-a",
-        "checked_at": "2027-01-01T19:15:01+01:00",
+        "checked_at": "2027-01-02T00:50:55+01:00",
         "seller": null,
         "product_name": "Apple Watch SE 3 GPS, Cassa 44 mm in alluminio mezzanotte con Cinturino Sport blu marino - M/L",
         "availability": "unavailable",
@@ -26323,11 +26365,18 @@
           "seller": null,
           "availability": "unavailable",
           "source": "requests"
+        },
+        {
+          "price": 309.0,
+          "checked_at": "2027-01-02T00:50:55+01:00",
+          "seller": null,
+          "availability": "unavailable",
+          "source": "requests"
         }
       ],
       "consecutive_failures": 0,
       "last_error": null,
-      "last_success_at": "2027-01-01T19:15:01+01:00",
+      "last_success_at": "2027-01-02T00:50:55+01:00",
       "last_error_at": null
     }
   }
